@@ -6,7 +6,7 @@ const RegisterPage = () => {
   const [formData, setFormData] = useState({
     fullName: "Marry Doe",
     phone: "Marry Doe",
-    email: "Marry Doe",
+    email: "MarryDoe@gmail.com",
     password: "Marry Doe",
     company: "Marry Doe",
     isAgency: true,
